@@ -1,0 +1,85 @@
+body {
+  background: #f6f7fb;
+  font-family: 'Cairo', sans-serif;
+  margin:0;
+  padding:0;
+}
+.main-title {
+  padding:20px 0 10px 0;
+  text-align:center;
+  font-size:28px;
+  font-weight:600;
+  letter-spacing:1px;
+  background:white;
+  margin-bottom:20px;
+  border-radius:12px;
+  box-shadow:0 2px 8px #eee;
+}
+#stats {
+  text-align:center;
+  margin:10px 0 30px 0;
+}
+.students-top {
+  background:#e4f7ea;
+  color:#258c51;
+  padding:7px 18px;
+  margin:0 8px;
+  border-radius:8px;
+  font-size:16px;
+  display:inline-block;
+}
+.students-absent {
+  background:#ffe6e5;
+  color:#e23b33;
+  padding:7px 18px;
+  margin:0 8px;
+  border-radius:8px;
+  font-size:16px;
+  display:inline-block;
+}
+.cards-container {
+  display:flex;
+  flex-wrap:wrap;
+  gap:24px;
+  justify-content:center;
+  margin-top:15px;
+}
+.student-card {
+  background:#fff;
+  min-width:230px;
+  width:260px;
+  border-radius:12px;
+  box-shadow:0 0 10px #ededf3;
+  padding:12px 7px 14px 7px;
+  margin:0 4px 12px 4px;
+  text-align:center;
+  transition: box-shadow .2s;
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  justify-content:space-between;
+}
+.student-card .row {
+  margin:2px 0;
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  font-size:16px;
+}
+.status-present { color: #267750; }
+.status-absent { color: #b3151c; }
+.tags {
+  margin-top: 7px;
+}
+.tag {
+  border-radius: 8px;
+  padding: 5px 13px;
+  margin: 2px 3px 0 3px;
+  font-size: 15px;
+  display: inline-block;
+}
+.tag-excellent, .tag-a, .tag-aplus, .tag-aminus { background:#e2f1ff; color:#2281ba;}
+.tag-track, .tag-cplus, .tag-c { background:#ffeaea; color:#b3151c;}
+.tag-new { background:#f7f7f7; color:#2281ba;}
+.tag-bplus, .tag-b { background:#fffbe6; color:#d2a60c;}
+.tag-default { background:#fff1e5; color:#c77615;}
